@@ -1,0 +1,6 @@
+Deep learning is a subfield of machine learning.
+It uses artificial neural networks with multiple layers
+to learn complex patterns from large datasets.
+
+Deep learning is widely used in computer vision,
+natural language processing, and speech recognition.    

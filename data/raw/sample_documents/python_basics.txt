@@ -1,0 +1,6 @@
+Python is a high-level programming language.
+It is widely used in web development, automation,
+data science, and artificial intelligence.
+
+Python supports multiple programming paradigms,
+including procedural, object-oriented, and functional programming.

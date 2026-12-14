@@ -1,0 +1,6 @@
+Machine learning is a branch of artificial intelligence.
+It enables computers to learn patterns from data
+without being explicitly programmed for every task.
+
+Common machine learning approaches include supervised learning,
+unsupervised learning, and reinforcement learning.
